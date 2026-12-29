@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "habit-tracker"
+version = "1.0.0"
+description = "Backend of a habit tracking app with a command-line interface"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Aryabod Nikpour" }]
+dependencies = ["click>=8.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+habit = "habit_tracker.cli:cli"
+
+[tool.setuptools]
+packages = ["habit_tracker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
