@@ -11,7 +11,7 @@ git clone https://github.com/Aryabod/habit-tracker.git
 cd habit-tracker
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -e ".[test]"
+pip install ".[test]"
 ```
 
 On Windows, use `py -m venv .venv` and `.venv\Scripts\activate` instead.
